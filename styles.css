@@ -21,7 +21,7 @@
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 24px;
-  --font-display: 'Syne', 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
@@ -141,13 +141,39 @@ button {
   letter-spacing: -0.03em;
 }
 
-.brand-mark {
+.brand-wordmark {
   display: inline-flex;
-  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+  align-items: baseline;
+  gap: 5px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  letter-spacing: -0.03em;
 }
 
-.brand:hover .brand-mark {
-  transform: scale(1.12) rotate(-8deg);
+.bw-beat {
+  display: inline-block;
+  color: var(--yellow);
+  transform: translateY(-2px);
+}
+
+.bw-jam {
+  position: relative;
+  color: var(--purple);
+  transform: translateY(1px);
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.brand:hover .bw-jam {
+  transform: translateY(-2px) rotate(-3deg);
+}
+
+.bw-dot {
+  font-size: 0.55rem;
+  color: var(--yellow);
+  vertical-align: super;
+  margin-left: -2px;
+  margin-right: 1px;
 }
 
 .main-nav {
@@ -254,20 +280,47 @@ button {
 /* Hero */
 .hero {
   position: relative;
-  padding: 56px 0 48px;
+  padding: 64px 0 56px;
   background:
-    radial-gradient(circle at 86% 18%, rgba(162, 56, 255, 0.22), transparent 38%),
-    radial-gradient(circle at 12% 82%, rgba(255, 107, 61, 0.14), transparent 36%);
+    radial-gradient(circle at 86% 18%, rgba(162, 56, 255, 0.20), transparent 38%),
+    radial-gradient(circle at 12% 82%, rgba(255, 107, 61, 0.12), transparent 36%);
   overflow: hidden;
 }
 
-.hero-grid {
+.hero-rhythm-bg {
+  position: absolute;
+  right: 4%;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  line-height: 0.84;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(5rem, 11vw, 9.5rem);
+  letter-spacing: -0.04em;
+  color: rgba(255, 255, 255, 0.035);
+  user-select: none;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-rhythm-bg span:nth-child(2) {
+  transform: translateX(-28px);
+  color: rgba(162, 56, 255, 0.07);
+}
+
+.hero-rhythm-bg span:nth-child(3) {
+  transform: translateX(12px);
+}
+
+.hero-inner {
   position: relative;
   z-index: 2;
-  display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 40px;
-  align-items: center;
+}
+
+.hero-content {
+  max-width: 720px;
 }
 
 .hero-kicker {
@@ -293,8 +346,9 @@ button {
 }
 
 .hero h1 {
-  font-size: clamp(2.15rem, 4.2vw, 3.25rem);
+  font-size: clamp(2.15rem, 4.3vw, 3.35rem);
   font-weight: 800;
+  line-height: 1.12;
   margin-bottom: 18px;
   color: var(--text);
 }
@@ -304,34 +358,16 @@ button {
 }
 
 .hero-subtitle {
-  font-size: 1.08rem;
+  font-size: 1.12rem;
   color: var(--text-muted);
   max-width: 54ch;
-  margin-bottom: 28px;
+  margin-bottom: 30px;
 }
 
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
-  margin-bottom: 26px;
-}
-
-.hero-trust {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 22px;
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  font-size: 0.88rem;
-  color: var(--text-muted);
-}
-
-.hero-trust li::before {
-  content: "✦ ";
-  color: var(--purple);
-  font-weight: 700;
 }
 
 /* Hero Visual (Deezer Pop-Sticker Stage) */
