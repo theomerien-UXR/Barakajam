@@ -4,7 +4,7 @@ window.BARAKA_AVATARS = [
   {
     id: 'vinyl',
     label: 'Vinyle',
-    bg: '#F7E8E1',
+    bg: '#A238FF',
     svg: `<svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
       <circle cx="32" cy="32" r="24" fill="#1E1E1E"/>
       <circle cx="32" cy="32" r="19" stroke="#3A3633" stroke-width="1.2"/>
@@ -16,7 +16,7 @@ window.BARAKA_AVATARS = [
   {
     id: 'guitar',
     label: 'Guitare folk',
-    bg: '#E3EFEA',
+    bg: '#F5E653',
     svg: `<svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
       <path d="M46 12L52 18L47 23L41 17L46 12Z" fill="#D95D39"/>
       <path d="M43 20L29 34" stroke="#1E1E1E" stroke-width="3.5" stroke-linecap="round"/>
@@ -28,7 +28,7 @@ window.BARAKA_AVATARS = [
   {
     id: 'bass',
     label: 'Basse groove',
-    bg: '#EAE6F3',
+    bg: '#8EEAF7',
     svg: `<svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
       <rect x="29" y="10" width="6" height="24" rx="2" fill="#1E1E1E"/>
       <circle cx="28" cy="14" r="2" fill="#D95D39"/>
@@ -42,7 +42,7 @@ window.BARAKA_AVATARS = [
   {
     id: 'drums',
     label: 'Batterie / MPC',
-    bg: '#FBF0DC',
+    bg: '#FF6B3D',
     svg: `<svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
       <rect x="14" y="24" width="36" height="22" rx="4" fill="#D95D39"/>
       <ellipse cx="32" cy="24" rx="18" ry="5" fill="#FAF8F5" stroke="#1E1E1E" stroke-width="2"/>
@@ -54,7 +54,7 @@ window.BARAKA_AVATARS = [
   {
     id: 'keys',
     label: 'Clavier / Synthé',
-    bg: '#E3EFEA',
+    bg: '#F4A2B8',
     svg: `<svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
       <rect x="11" y="20" width="42" height="24" rx="4" fill="#1E1E1E"/>
       <rect x="14" y="23" width="36" height="18" rx="2" fill="#FAF8F5"/>
@@ -71,7 +71,7 @@ window.BARAKA_AVATARS = [
   {
     id: 'sax',
     label: 'Cuivres / Sax',
-    bg: '#FBF0DC',
+    bg: '#F5E653',
     svg: `<svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
       <path d="M22 14H28L32 42C32 46 36 48 40 46C43 44 44 39 42 35L47 33C51 40 48 49 41 52C33 55 25 50 25 41L23 19H18V14H22Z" fill="#D49A35"/>
       <ellipse cx="45" cy="34" rx="5" ry="2.5" transform="rotate(-22 45 34)" fill="#1E1E1E"/>
@@ -83,7 +83,7 @@ window.BARAKA_AVATARS = [
   {
     id: 'mic',
     label: 'Chant / Micro',
-    bg: '#F7E8E1',
+    bg: '#8EEAF7',
     svg: `<svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
       <rect x="24" y="12" width="16" height="24" rx="8" fill="#3D7A68"/>
       <line x1="25" y1="20" x2="39" y2="20" stroke="#FAF8F5" stroke-width="1.8"/>
@@ -96,7 +96,7 @@ window.BARAKA_AVATARS = [
   {
     id: 'amp',
     label: 'Ampli cozy',
-    bg: '#EFECE6',
+    bg: '#A238FF',
     svg: `<svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
       <rect x="13" y="16" width="38" height="32" rx="4" fill="#1E1E1E"/>
       <rect x="17" y="25" width="30" height="19" rx="2" fill="#E5E0D8"/>

@@ -869,7 +869,7 @@
     canvas.width = canvas.offsetWidth;
     canvas.height = canvas.offsetHeight;
 
-    const colors = ['#D95D39', '#3D7A68', '#D49A35', '#1E1E1E', '#E8A895'];
+    const colors = ['#A238FF', '#F5E653', '#FF6B3D', '#8EEAF7', '#F4A2B8', '#FFFFFF'];
     const particles = Array.from({ length: 42 }, () => ({
       x: canvas.width * (0.2 + Math.random() * 0.6),
       y: canvas.height * 0.45,
