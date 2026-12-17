@@ -7,7 +7,7 @@
   <meta name="description" content="Plateforme locale et bienveillante pour trouver des partenaires de jam près de chez toi, filtrer par instrument, niveau ou quartier et proposer une session.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,9 +16,16 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#" class="brand" aria-label="Baraka Jam, retour en haut de page">
-        <span class="brand-wordmark" aria-hidden="true">
-          <span class="bw-baraka">B<span class="bw-beat">a</span>raka</span>
-          <span class="bw-jam">J<span class="bw-dot">◆</span>am</span>
+        <span class="brand-badge" aria-hidden="true">
+          <svg viewBox="0 0 44 48" width="36" height="40" fill="none">
+            <path d="M4 6C4 3.79086 5.79086 2 8 2H23C32.3888 2 39 7.8203 39 15.2C39 19.6 36.6 23.1 32.8 25C37.6 26.8 41 30.8 41 36C41 43.2 34.4 46 24.5 46H8C5.79086 46 4 44.2091 4 42V6Z" fill="#F5E653"/>
+            <circle cx="17" cy="17" r="3.4" fill="#0F0D13"/>
+            <circle cx="27" cy="15.5" r="3.4" fill="#0F0D13"/>
+          </svg>
+        </span>
+        <span class="brand-stack" aria-hidden="true">
+          <span class="brand-line-top">Baraka</span>
+          <span class="brand-line-bottom">Jam</span>
         </span>
       </a>
 
@@ -37,7 +44,7 @@
         <span>JAM</span>
         <span>JAM</span>
       </div>
-      <div class="container hero-inner">
+      <div class="container hero-grid">
         <div class="hero-content">
           <p class="hero-kicker">
             <span class="kicker-dot" aria-hidden="true"></span>
@@ -51,6 +58,14 @@
             <a href="#annuaire" class="btn btn-primary">Découvrir les musiciens</a>
             <button type="button" class="btn btn-secondary" id="hero-create-btn">Créer ma carte de musicien</button>
           </div>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=80"
+            alt="Ambiance chaleureuse de session musicale entre amis"
+            class="hero-photo"
+          >
         </div>
       </div>
     </section>
